@@ -1,0 +1,166 @@
+/* Workspace Layout */
+.workspace {
+    padding: 2rem 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.workspace-grid {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 1.5rem;
+    min-height: 600px;
+    align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+    .workspace-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.panel {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+}
+
+.panel-header {
+    padding: 0.75rem 1.25rem;
+    background: #1e293b;
+    border-bottom: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+}
+
+.editor-wrapper {
+    flex: 1;
+    background: #0b1120;
+    position: relative;
+}
+
+.code-editor {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    background: transparent;
+    border: none;
+    padding: 1.5rem;
+    color: #e2e8f0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    resize: none;
+    outline: none;
+}
+
+.panel-footer {
+    padding: 1rem;
+    background: #1e293b;
+    border-top: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: #6366f1;
+    color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: #4f46e5;
+}
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.status-text {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+/* Diagram Preview Styles */
+.preview-content {
+    flex: 1;
+    background: #020617;
+    position: relative;
+    overflow: hidden;
+    /* Prevent bleed through */
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    /* Critical for scrollable children */
+}
+
+.diagram-wrapper {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.diagram-container {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    /* Internal scrolling! */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Mermaid SVG scale fix */
+.diagram-container svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    color: #64748b;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
+.icon-btn:hover:not(:disabled) {
+    background: #334155;
+    color: white;
+}
+
+.icon-btn:disabled {
+    opacity: 0.3;
+}

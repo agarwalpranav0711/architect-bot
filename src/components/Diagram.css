@@ -1,0 +1,36 @@
+/* Professional Diagram Styling */
+.diagram-container svg {
+    max-width: none !important;
+    /* Allow scrollbars to take over */
+    height: auto !important;
+    padding: 2rem;
+}
+
+.node rect,
+.node circle,
+.node polygon {
+    stroke-width: 1.5px !important;
+    fill: #1e293b !important;
+    /* Matches panel sub-elements */
+}
+
+.edgePath path {
+    stroke: #475569 !important;
+    stroke-width: 1.5px !important;
+}
+
+.arrowheadPath {
+    fill: #475569 !important;
+}
+
+.label text {
+    fill: #f8fafc !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 13px !important;
+}
+
+.cluster rect {
+    fill: rgba(30, 41, 59, 0.4) !important;
+    stroke: #334155 !important;
+    stroke-dasharray: 4;
+}
